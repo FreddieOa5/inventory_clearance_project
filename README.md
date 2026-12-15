@@ -25,7 +25,7 @@ The analysis identified 751 SKUs worth €446,175 that require clearance. A furt
 ![SKU's Decisions by Product Category](images/clearnace_table.png)
 
 The analysis compared product categories A–Z based on the number of SKUs marked for discount, clearance, or OK. Category **I** had the highest number of SKUs marked for clearance, followed by categories **A** and **F**. Category **C** had the highest number of SKUs marked for discount, while category **W** had the highest number of SKUs marked as OK. The results show differences in inventory status across the product categories, with some categories having more SKUs requiring clearance or discounts than others.
-Percentage of SKUs that lose money is  23.56 %
+
 ## Recommendation
 
 | Priority | Action | Expected impact |
@@ -40,6 +40,7 @@ Percentage of SKUs that lose money is  23.56 %
 **Business inputs**
 
 - The time value of money uses an annual rate of 3%.
+- Percentage of SKUs that lose money is  23.56 %
 
 **Assumptions**
 
