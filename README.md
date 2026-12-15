@@ -30,7 +30,6 @@ The analysis compared product categories A–Z based on the number of SKUs marke
 
 | Priority | Action | Expected impact |
 | --- | --- | --- |
-
 | 1 | Clear 751 SkU's on clearances | Generate € 446k in profit for cleared SKUs | Categories I, A, and F have the highest number of SKUs marked for clearance. This helps identify where clearance activity should be focused. |
 | 2 | Target discount decisions for 427 SKUs |  Generate € 289k in profit from SKU's on discount | Category C has the highest number of SKUs marked for discount. This helps identify where discounted sales are most relevant. |
 
