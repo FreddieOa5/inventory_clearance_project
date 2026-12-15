@@ -23,6 +23,7 @@ The analysis identified 751 SKUs worth €446,175 that require clearance. A furt
 
 ### 2. The number of SKUs for each decision (Clearance, Discount, OK)
 ![SKU's Decisions by Product Category](images/clearance_table.png)
+![Total Profit & Count Summary](images/total_profit_count_summary.png)
 
 The analysis compared product categories A–Z based on the number of SKUs marked for discount, clearance, or OK. Category **I** had the highest number of SKUs marked for clearance, followed by categories **A** and **F**. Category **C** had the highest number of SKUs marked for discount, while category **W** had the highest number of SKUs marked as OK. The results show differences in inventory status across the product categories, with some categories having more SKUs requiring clearance or discounts than others.
 
